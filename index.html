@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suizen Software | Independent Android App Studio</title>
+  <meta name="description" content="Suizen Software designs and develops reliable Android applications, utility tools, and engaging mobile games built for everyday performance.">
+  <link rel="canonical" href="https://suizensoftware.in/">
+
+  <link rel="icon" type="image/png" sizes="512x512" href="https://suizensoftware.in/logo.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="https://suizensoftware.in/logo.png">
+  <meta name="theme-color" content="#1d4ed8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Suizen Software">
+  <meta property="og:title" content="Suizen Software | Independent Android App Studio">
+  <meta property="og:description" content="Suizen Software designs and develops reliable Android applications, utility tools, and engaging mobile games built for everyday performance.">
+  <meta property="og:url" content="https://suizensoftware.in/">
+  <meta property="og:image" content="https://suizensoftware.in/logo.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://suizensoftware.in/#organization",
+        "name": "Suizen Software",
+        "url": "https://suizensoftware.in/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://suizensoftware.in/#logo",
+          "url": "https://suizensoftware.in/logo.png",
+          "contentUrl": "https://suizensoftware.in/logo.png",
+          "width": 512,
+          "height": 512,
+          "caption": "Suizen Software"
+        },
+        "image": {
+          "@id": "https://suizensoftware.in/#logo"
+        },
+        "description": "Suizen Software is an independent Android app studio focused on utility tools, mobile games, and user-friendly digital experiences.",
+        "email": "suizensoftware@gmail.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://suizensoftware.in/#website",
+        "url": "https://suizensoftware.in/",
+        "name": "Suizen Software",
+        "alternateName": "suizensoftware.in",
+        "publisher": {
+          "@id": "https://suizensoftware.in/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://suizensoftware.in/#webpage",
+        "url": "https://suizensoftware.in/",
+        "name": "Suizen Software | Independent Android App Studio",
+        "isPartOf": {
+          "@id": "https://suizensoftware.in/#website"
+        },
+        "about": {
+          "@id": "https://suizensoftware.in/#organization"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://suizensoftware.in/#logo"
+        },
+        "description": "Suizen Software designs and develops reliable Android applications, utility tools, and engaging mobile games built for everyday performance.",
+        "dateModified": "2027-01-01"
+      },
+      {
+        "@type": "SiteNavigationElement",
+        "name": "Privacy Policy",
+        "url": "https://suizensoftware.in/privacy-policy.html"
+      },
+      {
+        "@type": "SiteNavigationElement",
+        "name": "Terms of Use",
+        "url": "https://suizensoftware.in/terms.html"
+      },
+      {
+        "@type": "SiteNavigationElement",
+        "name": "Account Deletion",
+        "url": "https://suizensoftware.in/account-deletion.html"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-page: #f6f9fe;
+      --bg-white: #ffffff;
+      --blue-950: #0b1930;
+      --blue-900: #112a54;
+      --blue-800: #1e3a8a;
+      --blue-700: #1d4ed8;
+      --blue-600: #2563eb;
+      --blue-100: #dbeafe;
+      --blue-50: #eff6ff;
+      --text-main: #0f1d33;
+      --text-body: #42546f;
+      --text-muted: #64748b;
+      --border: #d9e5f7;
+      --border-strong: #bfdbfe;
+      --shadow-sm: 0 2px 10px rgba(15, 29, 51, 0.04);
+      --shadow-md: 0 14px 36px rgba(29, 78, 216, 0.08);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --container: 1180px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .brand-text {
+      font-family: 'Outfit', 'Inter', sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--blue-700), var(--blue-900));
+      color: var(--bg-white);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      color: var(--blue-950);
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 1.8rem;
+    }
+
+    .desktop-nav a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-body);
+      transition: color 0.2s ease;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--blue-700);
+    }
+
+    .btn-header {
+      background: var(--blue-700);
+      color: var(--bg-white) !important;
+      padding: 0.6rem 1.3rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-header:hover {
+      background: var(--blue-800);
+      transform: translateY(-1px);
+    }
+
+    /* Mobile Menu Button */
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-white);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .menu-line {
+      width: 18px;
+      height: 2px;
+      background: var(--blue-950);
+      border-radius: 2px;
+    }
+
+    .nav-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 25, 48, 0.42);
+      z-index: 200;
+    }
+
+    .nav-backdrop.open {
+      display: block;
+    }
+
+    .mobile-panel {
+      position: fixed;
+      top: 0;
+      right: -320px;
+      width: 290px;
+      max-width: 86vw;
+      height: 100vh;
+      background: var(--bg-white);
+      z-index: 250;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-left: 1px solid var(--border);
+      box-shadow: -12px 0 32px rgba(11, 25, 48, 0.14);
+      transition: right 0.28s ease;
+    }
+
+    .mobile-panel.open {
+      right: 0;
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 1rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .panel-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--blue-950);
+    }
+
+    .panel-close {
+      border: 1px solid var(--border);
+      background: var(--blue-50);
+      color: var(--blue-900);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .panel-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .panel-links a {
+      padding: 0.72rem 0.85rem;
+      border-radius: 10px;
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .panel-links a:hover {
+      background: var(--blue-50);
+      color: var(--blue-700);
+    }
+
+    .panel-cta {
+      margin-top: 0.75rem;
+      background: var(--blue-700);
+      color: var(--bg-white) !important;
+      text-align: center;
+    }
+
+    .panel-cta:hover {
+      background: var(--blue-800) !important;
+    }
+
+    .panel-mail-note {
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      word-break: break-word;
+    }
+
+    .panel-mail-note a {
+      color: var(--blue-700);
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, var(--bg-white) 0%, var(--blue-50) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 4.5rem 0 4.8rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--blue-100);
+      color: var(--blue-800);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 0.42rem 0.95rem;
+      border-radius: 8px;
+      margin-bottom: 1.3rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.6vw, 3.65rem);
+      line-height: 1.1;
+      letter-spacing: -1px;
+      color: var(--blue-950);
+      margin-bottom: 1.25rem;
+      font-weight: 800;
+    }
+
+    .hero h1 span {
+      color: var(--blue-700);
+    }
+
+    .hero-lead {
+      font-size: 1.07rem;
+      color: var(--text-body);
+      max-width: 560px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--blue-700);
+      color: var(--bg-white);
+      padding: 0.85rem 1.7rem;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      box-shadow: 0 8px 20px rgba(29, 78, 216, 0.18);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--blue-800);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-white);
+      color: var(--blue-800);
+      border: 1px solid var(--border-strong);
+      padding: 0.85rem 1.6rem;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--blue-700);
+      background: var(--blue-50);
+    }
+
+    /* Hero Studio Panel */
+    .studio-panel {
+      background: linear-gradient(160deg, var(--blue-800) 0%, var(--blue-950) 100%);
+      color: var(--bg-white);
+      border-radius: 22px;
+      padding: 2.1rem;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .panel-kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      font-weight: 700;
+      color: #bfdbfe;
+      margin-bottom: 0.5rem;
+    }
+
+    .studio-panel h2 {
+      font-size: 1.48rem;
+      line-height: 1.25;
+      margin-bottom: 1.5rem;
+      color: var(--bg-white);
+    }
+
+    .pillar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .pillar-row {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 0.95rem 1.1rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9rem;
+    }
+
+    .pillar-num {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #93c5fd;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .pillar-row h3 {
+      font-size: 1rem;
+      color: var(--bg-white);
+      margin-bottom: 0.15rem;
+      font-weight: 700;
+    }
+
+    .pillar-row p {
+      font-size: 0.86rem;
+      color: #dbeafe;
+      line-height: 1.5;
+    }
+
+    /* Sections */
+    .section {
+      padding: 4.5rem 0;
+    }
+
+    .section-white {
+      background: var(--bg-white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 650px;
+      margin-bottom: 2.6rem;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--blue-700);
+      margin-bottom: 0.55rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.85rem, 3vw, 2.35rem);
+      color: var(--blue-950);
+      letter-spacing: -0.5px;
+      margin-bottom: 0.65rem;
+    }
+
+    .section-head p {
+      color: var(--text-body);
+      font-size: 1rem;
+    }
+
+    /* Focus Cards */
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.6rem;
+    }
+
+    .focus-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--blue-700);
+      border-radius: var(--radius-md);
+      padding: 1.85rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .focus-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .icon-slot {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--blue-50);
+      border: 1px solid var(--blue-100);
+      color: var(--blue-700);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 1.2rem;
+      overflow: hidden;
+    }
+
+    .icon-slot img {
+      width: 28px;
+      height: 28px;
+      object-fit: contain;
+    }
+
+    .focus-card h3 {
+      font-size: 1.2rem;
+      color: var(--blue-950);
+      margin-bottom: 0.5rem;
+    }
+
+    .focus-card p {
+      color: var(--text-body);
+      font-size: 0.94rem;
+    }
+
+    /* Standards Grid */
+    .standards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.4rem;
+    }
+
+    .standard-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.65rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 1.1rem;
+    }
+
+    .standard-card .icon-slot {
+      margin-bottom: 0;
+      flex-shrink: 0;
+      background: var(--bg-white);
+    }
+
+    .standard-card h3 {
+      font-size: 1.1rem;
+      color: var(--blue-950);
+      margin-bottom: 0.35rem;
+    }
+
+    .standard-card p {
+      font-size: 0.92rem;
+      color: var(--text-body);
+    }
+
+    /* Upcoming Releases Box */
+    .release-banner {
+      background: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-900) 100%);
+      color: var(--bg-white);
+      border-radius: var(--radius-lg);
+      padding: 2.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .release-copy {
+      max-width: 640px;
+    }
+
+    .release-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      color: var(--bg-white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      padding: 0.32rem 0.8rem;
+      border-radius: 6px;
+      margin-bottom: 0.9rem;
+    }
+
+    .release-banner h2 {
+      font-size: clamp(1.65rem, 2.8vw, 2.15rem);
+      color: var(--bg-white);
+      margin-bottom: 0.65rem;
+    }
+
+    .release-banner p {
+      color: #dbeafe;
+      font-size: 0.98rem;
+    }
+
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-white);
+      color: var(--blue-800);
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 0.88rem 1.7rem;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-white:hover {
+      background: var(--blue-50);
+      transform: translateY(-1px);
+    }
+
+    /* Legal & Support Hub */
+    .policy-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .policy-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.7rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .policy-card:hover {
+      border-color: var(--blue-600);
+      transform: translateY(-2px);
+    }
+
+    .policy-card h3 {
+      font-size: 1.15rem;
+      color: var(--blue-950);
+      margin-bottom: 0.4rem;
+    }
+
+    .policy-card p {
+      font-size: 0.92rem;
+      color: var(--text-body);
+    }
+
+    .policy-link-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--blue-700);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--blue-950);
+      color: #dbeafe;
+      padding: 4rem 0 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 2.8rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-brand .brand-text {
+      color: var(--bg-white);
+    }
+
+    .footer-brand p {
+      margin-top: 0.95rem;
+      color: #bfdbfe;
+      font-size: 0.93rem;
+      max-width: 390px;
+    }
+
+    .footer-mail {
+      display: inline-block;
+      margin-top: 1rem;
+      color: var(--bg-white);
+      font-weight: 600;
+      font-size: 0.93rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+      padding-bottom: 2px;
+      word-break: break-word;
+    }
+
+    .footer-mail:hover {
+      border-color: var(--bg-white);
+    }
+
+    .footer-col h4 {
+      color: var(--bg-white);
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 1rem;
+    }
+
+    .footer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-list a {
+      font-size: 0.92rem;
+      color: #bfdbfe;
+      transition: color 0.2s ease;
+    }
+
+    .footer-list a:hover {
+      color: var(--bg-white);
+    }
+
+    .footer-bottom {
+      padding-top: 1.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: #93c5fd;
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 1.35rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-bottom-links a {
+      color: #dbeafe;
+      font-weight: 500;
+    }
+
+    .footer-bottom-links a:hover {
+      color: var(--bg-white);
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2.2rem;
+      }
+
+      .focus-grid,
+      .policy-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .release-banner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .desktop-nav {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .focus-grid,
+      .standards-grid,
+      .policy-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 3rem 0 3.2rem;
+      }
+
+      .section {
+        padding: 3.4rem 0;
+      }
+
+      .release-banner {
+        padding: 2rem 1.5rem;
+      }
+
+      .studio-panel {
+        padding: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="nav-backdrop" id="navBackdrop" onclick="toggleDrawer()"></div>
+
+  <aside class="mobile-panel" id="mobilePanel" aria-label="Mobile Navigation">
+    <div>
+      <div class="panel-head">
+        <span class="panel-title">Suizen Software</span>
+        <button type="button" class="panel-close" onclick="toggleDrawer()">Close</button>
+      </div>
+      <nav class="panel-links">
+        <a href="#focus" onclick="toggleDrawer()">What We Build</a>
+        <a href="#standards" onclick="toggleDrawer()">Standards</a>
+        <a href="#releases" onclick="toggleDrawer()">Releases</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="account-deletion.html">Account Deletion</a>
+        <a href="mailto:suizensoftware@gmail.com" class="panel-cta">Email Studio</a>
+      </nav>
+    </div>
+    <div class="panel-mail-note">
+      Support email:<br>
+      <a href="mailto:suizensoftware@gmail.com">suizensoftware@gmail.com</a>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Suizen Software Home">
+        <img class="brand-img" src="logo.png" alt="Suizen Software logo" width="38" height="38" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <span class="brand-mark" style="display:none;" aria-hidden="true">SS</span>
+        <span class="brand-text">Suizen Software</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#focus">Focus Areas</a>
+        <a href="#standards">Standards</a>
+        <a href="#releases">Releases</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="mailto:suizensoftware@gmail.com" class="btn-header">Contact</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" onclick="toggleDrawer()" aria-label="Open menu" aria-expanded="false" id="menuToggle">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Independent Android Studio</span>
+          <h1>Purposeful Mobile Apps Built With <span>Clarity &amp; Care</span></h1>
+          <p class="hero-lead">Suizen Software develops lightweight Android applications, practical utility tools, and engaging mobile games designed for smooth everyday use and dependable performance.</p>
+          <div class="hero-actions">
+            <a href="#focus" class="btn-primary">Explore Studio Focus</a>
+            <a href="mailto:suizensoftware@gmail.com" class="btn-outline">Email Us</a>
+          </div>
+        </div>
+
+        <aside class="studio-panel" aria-label="Studio Approach">
+          <p class="panel-kicker">Studio Approach</p>
+          <h2>Focused on clean products, stable code, and clear user controls.</h2>
+          <div class="pillar-list">
+            <div class="pillar-row">
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Smooth Performance</h3>
+                <p>Responsive interfaces tuned for fast startup and reliable operation across modern Android devices.</p>
+              </div>
+            </div>
+            <div class="pillar-row">
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Clear User Policies</h3>
+                <p>Centralized privacy, terms, and account deletion guides that remain simple to read and access.</p>
+              </div>
+            </div>
+            <div class="pillar-row">
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>Direct Support</h3>
+                <p>Dedicated email assistance for questions, feedback, and user data requests.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="focus">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">What We Build</span>
+          <h2>Core Focus Areas</h2>
+          <p>Every product from Suizen Software starts with a straightforward goal: deliver value without clutter.</p>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card">
+            <!-- Replace 01 with your custom icon: <img src="icons/games.png" alt="Mobile Games icon"> -->
+            <div class="icon-slot" aria-hidden="true">01</div>
+            <h3>Mobile Games</h3>
+            <p>Accessible casual and interactive games crafted with crisp controls, short play sessions, and balanced progression.</p>
+          </article>
+
+          <article class="focus-card">
+            <!-- Replace 02 with your custom icon: <img src="icons/utility.png" alt="Utility Apps icon"> -->
+            <div class="icon-slot" aria-hidden="true">02</div>
+            <h3>Utility Applications</h3>
+            <p>Focused Android tools built to simplify daily workflows with clean screens and minimal resource usage.</p>
+          </article>
+
+          <article class="focus-card">
+            <!-- Replace 03 with your custom icon: <img src="icons/connected.png" alt="Connected Services icon"> -->
+            <div class="icon-slot" aria-hidden="true">03</div>
+            <h3>Connected Experiences</h3>
+            <p>Cloud-supported apps featuring account syncing, structured engagement features, and dependable backend stability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="standards">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Engineering</span>
+          <h2>How We Build Software</h2>
+          <p>Our development process balances usability, privacy awareness, and long-term maintainability.</p>
+        </div>
+
+        <div class="standards-grid">
+          <div class="standard-card">
+            <!-- Replace 01 with your custom icon: <img src="icons/android.png" alt="Android Engineering icon"> -->
+            <div class="icon-slot" aria-hidden="true">01</div>
+            <div>
+              <h3>Modern Android Craft</h3>
+              <p>Built for current Android releases with adaptive layouts, clean navigation, and efficient memory behavior.</p>
+            </div>
+          </div>
+
+          <div class="standard-card">
+            <!-- Replace 02 with your custom icon: <img src="icons/security.png" alt="Data Protection icon"> -->
+            <div class="icon-slot" aria-hidden="true">02</div>
+            <div>
+              <h3>Encrypted Connections</h3>
+              <p>Network requests use standard HTTPS and TLS encryption alongside clear permission disclosures when optional features are enabled.</p>
+            </div>
+          </div>
+
+          <div class="standard-card">
+            <!-- Replace 03 with your custom icon: <img src="icons/design.png" alt="Clean UI icon"> -->
+            <div class="icon-slot" aria-hidden="true">03</div>
+            <div>
+              <h3>Readable Interfaces</h3>
+              <p>Straightforward visual hierarchy and touch-friendly controls designed so users can navigate effortlessly on any screen size.</p>
+            </div>
+          </div>
+
+          <div class="standard-card">
+            <!-- Replace 04 with your custom icon: <img src="icons/policy.png" alt="Policy Transparency icon"> -->
+            <div class="icon-slot" aria-hidden="true">04</div>
+            <div>
+              <h3>Policy Transparency</h3>
+              <p>Shared legal documentation aligned with mobile platform guidelines, including straightforward account and data deletion instructions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="releases">
+      <div class="container">
+        <div class="release-banner">
+          <div class="release-copy">
+            <span class="release-badge">Upcoming Releases</span>
+            <h2>New Android Projects Are In Development</h2>
+            <p>Our initial catalog of apps and games is currently being finalized before public listing. For studio inquiries, support questions, or policy assistance, reach out directly by email.</p>
+          </div>
+          <a href="mailto:suizensoftware@gmail.com" class="btn-white">suizensoftware@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="legal-hub">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Documentation</span>
+          <h2>Unified Policies for Every App</h2>
+          <p>All applications published under Suizen Software share a single, transparent set of policy and data control pages.</p>
+        </div>
+
+        <div class="policy-grid">
+          <a href="privacy-policy.html" class="policy-card">
+            <div>
+              <h3>Privacy Policy</h3>
+              <p>Understand what information may be processed across our apps, optional permissions, and how your data choices work.</p>
+            </div>
+            <span class="policy-link-label">Read Privacy Policy</span>
+          </a>
+
+          <a href="terms.html" class="policy-card">
+            <div>
+              <h3>Terms of Use</h3>
+              <p>Review usage rules, fair play standards, virtual item terms, and general conditions covering our services.</p>
+            </div>
+            <span class="policy-link-label">Read Terms of Use</span>
+          </a>
+
+          <a href="account-deletion.html" class="policy-card">
+            <div>
+              <h3>Account Deletion</h3>
+              <p>Submit a permanent account and data deletion request directly by email without reinstalling the app.</p>
+            </div>
+            <span class="policy-link-label">Open Deletion Guide</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="Suizen Software Home">
+            <img class="brand-img" src="logo.png" alt="Suizen Software logo" width="38" height="38" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <span class="brand-mark" style="display:none;" aria-hidden="true">SS</span>
+            <span class="brand-text">Suizen Software</span>
+          </a>
+          <p>Independent Android app and mobile game studio focused on dependable engineering, simple design, and transparent user policies.</p>
+          <a href="mailto:suizensoftware@gmail.com" class="footer-mail">suizensoftware@gmail.com</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul class="footer-list">
+            <li><a href="#focus">Focus Areas</a></li>
+            <li><a href="#standards">Engineering Standards</a></li>
+            <li><a href="#releases">Upcoming Releases</a></li>
+            <li><a href="mailto:suizensoftware@gmail.com">Contact Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul class="footer-list">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="account-deletion.html">Account Deletion</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2027 Suizen Software. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="privacy-policy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="account-deletion.html">Data Deletion</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleDrawer() {
+      const panel = document.getElementById('mobilePanel');
+      const backdrop = document.getElementById('navBackdrop');
+      const button = document.getElementById('menuToggle');
+      const isOpen = panel.classList.toggle('open');
+      backdrop.classList.toggle('open', isOpen);
+      button.setAttribute('aria-expanded', String(isOpen));
+    }
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        const panel = document.getElementById('mobilePanel');
+        if (panel.classList.contains('open')) {
+          toggleDrawer();
+        }
+      }
+    });
+  </script>
+</body>
+</html>
